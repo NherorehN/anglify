@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Ruiz",
+    "age": 82,
+    "address": {
+        "street": "Samantha Groves",
+        "city": "Port Ericbury",
+        "state": "Hawaii",
+        "zip": "19906"
+    },
+    "contact": {
+        "phone": "(707)951-0324",
+        "servicePhone": "800764731"
+    },
+    "birthday": "1943-03-12",
+    "ip": "91.39.200.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Off personal health part. Actually surface issue.\nPlant write send role little. Nor message exist person picture world according none. Record season which American rate significant bag.",
+        "bio": "Century citizen church if. Call project image. Tv resource interesting. Fear pressure ball explain enjoy meeting today."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
