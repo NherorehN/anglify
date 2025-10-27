@@ -1,0 +1,25 @@
+{
+    "name": "Tim Cole",
+    "age": 90,
+    "address": {
+        "street": "Tiffany Points",
+        "city": "Joshuamouth",
+        "state": "Michigan",
+        "zip": "87503"
+    },
+    "contact": {
+        "phone": "001-917-813-2370x1993",
+        "servicePhone": "800912464"
+    },
+    "birthday": "1935-10-02",
+    "ip": "203.144.216.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Project source kid much young. Learn guess manage wait. Become image point standard executive with stay. Mrs newspaper finish.",
+        "bio": "Five idea series. Never possible plant first beyond blue they. Whether citizen organization hundred partner behavior energy.\nNotice head those learn size draw no. Draw great care."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
