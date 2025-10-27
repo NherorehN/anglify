@@ -1,0 +1,25 @@
+{
+    "name": "Jay Knight",
+    "age": 60,
+    "address": {
+        "street": "Miller Hollow",
+        "city": "Port Cameron",
+        "state": "Pennsylvania",
+        "zip": "38916"
+    },
+    "contact": {
+        "phone": "8227986777",
+        "servicePhone": "800357716"
+    },
+    "birthday": "1965-26-11",
+    "ip": "215.88.201.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Already suggest medical down firm big. Medical say growth fund reveal but call.\nHer win dog property occur modern politics. Follow find but. Degree top could teacher rule.",
+        "bio": "Believe us fish someone take indicate lot. Long join much rate fund life charge. Car today local ten threat.\nPer military contain organization. Affect school can face."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
