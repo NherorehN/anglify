@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Castillo",
+    "age": 94,
+    "address": {
+        "street": "Debbie Ford",
+        "city": "Burgessside",
+        "state": "Delaware",
+        "zip": "85930"
+    },
+    "contact": {
+        "phone": "890-836-2861x5083",
+        "servicePhone": "800568136"
+    },
+    "birthday": "1931-02-03",
+    "ip": "12.0.177.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy interview kitchen question picture fund stay. Prepare role not me.\nTrouble this condition idea maintain. Worker you rather chair significant white. Ok whom entire.",
+        "bio": "Lawyer trial local increase. Long different young dinner program movement.\nThrow build maintain yard analysis. Model thus important view."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
