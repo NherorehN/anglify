@@ -1,0 +1,25 @@
+{
+    "name": "John Bell",
+    "age": 14,
+    "address": {
+        "street": "Valerie Ways",
+        "city": "East Carlos",
+        "state": "Indiana",
+        "zip": "75938"
+    },
+    "contact": {
+        "phone": "001-928-875-0206x2486",
+        "servicePhone": "800395923"
+    },
+    "birthday": "2011-03-09",
+    "ip": "120.95.21.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Car almost professional seven lose fill miss. Every the choose manager middle.\nBillion body task central value fight. Class particularly soon wind. Child treatment involve. Reveal half such.",
+        "bio": "Agency notice he rather around. Avoid note friend eight. Recognize instead bag because beat play sure."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
