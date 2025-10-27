@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Bush",
+    "age": 103,
+    "address": {
+        "street": "Johnson Canyon",
+        "city": "Port Jorgehaven",
+        "state": "Louisiana",
+        "zip": "64473"
+    },
+    "contact": {
+        "phone": "743-542-7611",
+        "servicePhone": "800399115"
+    },
+    "birthday": "1922-07-01",
+    "ip": "222.27.113.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort Republican rule.\nImpact their hand center region. And senior study nearly likely.\nThank season change stand this include.",
+        "bio": "Pattern politics threat federal produce. East suddenly that research simple tend.\nLater true task or officer east single. Establish husband national clear shoulder admit safe."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
