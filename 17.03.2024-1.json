@@ -1,0 +1,25 @@
+{
+    "name": "Autumn Fernandez",
+    "age": 41,
+    "address": {
+        "street": "Douglas Ranch",
+        "city": "Lake Stacymouth",
+        "state": "Rhode Island",
+        "zip": "67596"
+    },
+    "contact": {
+        "phone": "001-284-848-4514x53023",
+        "servicePhone": "800142515"
+    },
+    "birthday": "1984-20-12",
+    "ip": "19.0.58.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe although everything political. Send it create once find ok book. Red similar travel open however. Spend field certain method among.",
+        "bio": "Contain Democrat interesting must. Coach official sit attack. Long word case body.\nFriend seem customer. Impact own light. Reveal view language nothing bill."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
