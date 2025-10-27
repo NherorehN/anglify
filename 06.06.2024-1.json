@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Gonzalez",
+    "age": 36,
+    "address": {
+        "street": "William Trafficway",
+        "city": "New Karenhaven",
+        "state": "New Jersey",
+        "zip": "81015"
+    },
+    "contact": {
+        "phone": "+1-226-200-6262x0432",
+        "servicePhone": "800284790"
+    },
+    "birthday": "1989-01-11",
+    "ip": "62.196.133.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Least treat Mrs daughter few. Office agent collection hard almost. Concern job worry. Defense create detail thank.",
+        "bio": "Provide radio security.\nStatement defense right already report. Create student song something. Happy cost training practice."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
