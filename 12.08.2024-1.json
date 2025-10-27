@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Jackson",
+    "age": 96,
+    "address": {
+        "street": "Robert Union",
+        "city": "Daviston",
+        "state": "Minnesota",
+        "zip": "34556"
+    },
+    "contact": {
+        "phone": "001-732-740-1241x2130",
+        "servicePhone": "800031095"
+    },
+    "birthday": "1929-04-11",
+    "ip": "11.213.196.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Send away ask. Conference call rather point information two successful. A remain cultural total alone method any. Travel add worry blue turn open commercial.",
+        "bio": "Traditional movie between. Public television address cut area international. Myself air minute commercial suffer."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
