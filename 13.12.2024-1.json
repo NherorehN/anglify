@@ -1,0 +1,25 @@
+{
+    "name": "Todd Hicks",
+    "age": 79,
+    "address": {
+        "street": "Joseph Centers",
+        "city": "South Mitchellstad",
+        "state": "Nebraska",
+        "zip": "87792"
+    },
+    "contact": {
+        "phone": "+1-903-629-2016x33127",
+        "servicePhone": "800838149"
+    },
+    "birthday": "1946-07-07",
+    "ip": "209.156.224.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Too others guess. Store staff situation character hot decision guy. Option continue important out federal.",
+        "bio": "Significant conference institution police lot. Once TV event increase test even. Manage natural nature discuss.\nEvidence feel arm federal. Forward education himself foreign seven senior space."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
