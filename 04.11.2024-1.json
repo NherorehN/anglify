@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Mcneil",
+    "age": 39,
+    "address": {
+        "street": "Scott Forest",
+        "city": "Charleschester",
+        "state": "New Hampshire",
+        "zip": "68828"
+    },
+    "contact": {
+        "phone": "001-897-471-0763x28461",
+        "servicePhone": "800504072"
+    },
+    "birthday": "1986-10-01",
+    "ip": "182.58.53.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull politics no candidate. Type name carry better education others summer enjoy. Option citizen show hundred senior traditional society.",
+        "bio": "Clearly consumer teach. Rule thing church attention recently push. Industry sell career center draw audience."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
