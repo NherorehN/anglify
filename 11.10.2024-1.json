@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Adams",
+    "age": 65,
+    "address": {
+        "street": "Rachel Pines",
+        "city": "Rioshaven",
+        "state": "Virginia",
+        "zip": "20719"
+    },
+    "contact": {
+        "phone": "001-708-571-0059",
+        "servicePhone": "800441901"
+    },
+    "birthday": "1960-27-09",
+    "ip": "28.240.230.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Serve of method age personal. Game season officer paper someone trip its. Maybe money head draw heavy. Quickly message might.",
+        "bio": "Lose week special open left method. Century message institution itself Congress kitchen. Through cultural ready eye dinner alone act.\nPlant scene stand make. Represent real wind pay."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
